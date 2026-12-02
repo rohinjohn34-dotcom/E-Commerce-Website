@@ -25,7 +25,11 @@ SECRET_KEY = 'django-insecure-q7%c6%iqm_39x2aqs06i-m8_n4vca@q!4x^(#(gqy5kxyzgt6d
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = [
+    'e-commerce-website-1-i5vr.onrender.com',
+    'localhost',
+    '127.0.0.1',
+]
 
 
 # Application definition
